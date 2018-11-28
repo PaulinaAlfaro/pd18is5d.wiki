@@ -1,10 +1,8 @@
-[[User Api]]
-   -[[hola]]
-
-[[Repository Api]]
-
-[[Resource Api]]
-
-[[database]]
-
-[[Pendiente]]
+# APIs
+   - [[User Api]]
+   - [[Repository Api]]
+   - [[Resource Api]]
+# Database
+   - [[database]]
+# Nuevas Secciones
+   - [[Pendiente]]
