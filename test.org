@@ -1,3 +1,0 @@
-#+BEGIN_QUOTE
-pagina de prueba
-#+END_QUOTE
